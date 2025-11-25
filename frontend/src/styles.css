@@ -1,0 +1,102 @@
+body {
+  background: #1e1e21;
+  background: url("https://static.vecteezy.com/system/resources/previews/024/396/102/large_2x/a-view-from-space-to-a-galaxy-and-stars-universe-filled-with-stars-nebula-and-galaxy-panoramic-shot-wide-format-elements-of-this-image-furnished-by-nasa-free-photo.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color:whitesmoke;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+   display: block;
+  text-align: left;
+
+}
+
+.card {
+  background: #0e0e3b;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+   display: block;
+  
+}
+
+.apod-image {
+  width: 80%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.gallery-card {
+  background: #1a1a4a;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gallery-card:hover {
+  transform: scale(1.03);
+}
+
+.gallery-card img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 50%;
+  /* background: rgba(0,0,0,0.6); */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  background: #222255;
+  padding: 20px;
+  width: 60%;
+  border-radius: 10px;
+  display: inline;
+}
+
+.modal-img {
+  width: 100%;
+  border-radius: 10px;
+}
+.apod-image {
+  display: inline;
+  max-width: 50%;   /* limits width to 80% of container */
+  height: 500px;     /* maintains aspect ratio */
+  /* display: block; */
+  margin: 20px auto; /* centers the image */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.gallery-card img {
+  width: 100%;       /* fills the card */
+  height: 200px;     /* fixed height for gallery cards */
+  object-fit: cover; /* crops the image nicely */
+  border-radius: 8px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
